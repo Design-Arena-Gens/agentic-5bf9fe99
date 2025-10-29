@@ -1,0 +1,56 @@
+@import "../styles/tokens.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  transition: background-color var(--transition-base),
+    color var(--transition-base);
+}
+
+::selection {
+  background-color: color-mix(in srgb, var(--color-terra) 50%, #ffffff 50%);
+  color: #fff;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.mesh-surface {
+  background-image: radial-gradient(
+      120% 120% at 20% 20%,
+      rgba(216, 110, 77, 0.18) 0%,
+      transparent 60%
+    ),
+    radial-gradient(
+      120% 120% at 80% 0%,
+      rgba(20, 106, 99, 0.12) 0%,
+      transparent 60%
+    );
+}
+
+.rtl {
+  direction: rtl;
+}
+
+.ltr {
+  direction: ltr;
+}
